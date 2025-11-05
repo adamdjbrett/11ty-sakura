@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ title or site.title }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <meta name="color-scheme" content="light dark">
+  <link rel="alternate" type="application/rss+xml" title="{{ site.title }} RSS Feed" href="/feed.xml">
+  <link rel="alternate" type="application/atom+xml" title="{{ site.title }} Atom Feed" href="/feed.atom">
+  {% inlineCSS "node_modules/sakura.css/css/sakura.css" %}
+  {% inlineCSS "src/assets/sakura-custom.css" %}
+</head>
+<body>
+  <header>
+    <div class="header-flex">
+      <h1><a href="/">{{ site.title }}</a></h1>
+      <nav>
+        <a href="/" {% if page.url == "/" %}class="active"{% endif %}>Home</a> |
+        <a href="/about/" {% if page.url == "/about/" %}class="active"{% endif %}>About</a> |
+        <a href="/blog/" {% if page.url.startsWith("/blog/") %}class="active"{% endif %}>Blog</a> |
+        <a href="/tags/" {% if page.url.startsWith("/tags/") %}class="active"{% endif %}>Tags</a>
+        <button id="theme-toggle" type="button" aria-pressed="false" style="margin-left: 1rem;">🌙</button>
+      </nav>
+    </div>
+  </header>
+  <main>
+    {{ content | safe }}
+  </main>
+  <footer>
+    <hr>
+    <p><small>&copy; {% year %} {{ site.author }} | Built with Eleventy + sakura.css</small></p>
+  </footer>
+  <script>
+    (function() {
+      const root = document.documentElement;
+      const storageKey = 'theme';
+      const toggle = document.getElementById('theme-toggle');
+      
+      function apply(theme) {
+        if (theme === 'dark') {
+          root.setAttribute('data-theme', 'dark');
+          if (toggle) toggle.textContent = '☀️';
+        } else {
+          root.removeAttribute('data-theme');
+          if (toggle) toggle.textContent = '🌙';
+        }
+      }
+      
+      function updatePressed() {
+        if (!toggle) return;
+        const isDark = root.getAttribute('data-theme') === 'dark';
+        toggle.setAttribute('aria-pressed', isDark ? 'true' : 'false');
+      }
+      
+      function toggleTheme() {
+        const isDark = root.getAttribute('data-theme') === 'dark';
+        const next = isDark ? 'light' : 'dark';
+        localStorage.setItem(storageKey, next);
+        apply(next);
+        updatePressed();
+      }
+      
+      // Initialize
+      let saved = localStorage.getItem(storageKey);
+      if (!saved) {
+        saved = (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+      }
+      apply(saved);
+      updatePressed();
+      
+      if (toggle) {
+        toggle.addEventListener('click', toggleTheme);
+      }
+    })();
+  </script>
+</body>
+</html>

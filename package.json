@@ -1,0 +1,18 @@
+{
+  "name": "11ty-sakura",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "eleventy",
+    "serve": "eleventy --serve"
+  },
+  "dependencies": {
+    "@11ty/eleventy": "3.1.2",
+    "sakura.css": "^1.5.0"
+  },
+  "devDependencies": {
+    "html-minifier-terser": "^7.2.0",
+    "markdown-it-footnote": "^4.0.0"
+  }
+}

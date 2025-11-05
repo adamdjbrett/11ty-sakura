@@ -1,0 +1,505 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>11ty Sakura</title>
+  <subtitle>A minimal Eleventy blog using sakura.css and a duotone palette</subtitle>
+  <link href="https://example.com/feed.atom" rel="self"/>
+  <link href="https://example.com/"/>
+  <updated>2025-11-04T00:00:00.000Z</updated>
+  <id>https://example.com/</id>
+  <author>
+    <name>Adam DJ Brett</name>
+  </author>
+  <entry>
+    <title>This is my first post.</title>
+    <link href="https://example.com/blog/firstpost/"/>
+    <updated>2018-05-01T00:00:00.000Z</updated>
+    <id>https://example.com/blog/firstpost/</id>
+    <content type="html"><![CDATA[&lt;p&gt;Leverage agile frameworks to provide a robust synopsis for high level overviews. Iterative approaches to corporate strategy foster collaborative thinking to further the overall value proposition. Organically grow the holistic world view of disruptive innovation via workplace diversity and empowerment.&lt;/p&gt;
+&lt;p&gt;Bring to the table win-win survival strategies to ensure proactive domination. At the end of the day, going forward, a new normal that has evolved from generation X is on the runway heading towards a streamlined cloud solution. User generated content in real-time will have multiple touchpoints for offshoring.&lt;/p&gt;
+&lt;h2&gt;Section Header&lt;/h2&gt;
+&lt;p&gt;Capitalize on low hanging fruit to identify a ballpark value added activity to beta test. Override the digital divide with additional clickthroughs from DevOps. Nanotechnology immersion along the information highway will close the loop on focusing solely on the bottom line.&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-diff-js&quot;&gt; // this is a command
+ function myCommand() {
++  let counter = 0;
+-  let counter = 1;
+   counter++;
+ }
+
+ // Test with a line break above this line.
+ console.log(&#39;Test&#39;);
+&lt;/code&gt;&lt;/pre&gt;
+]]></content>
+    <summary>This is a post on My Blog about agile frameworks.</summary>
+    <category term="another tag"/>
+  </entry>
+  <entry>
+    <title>This is my second post with a much longer title.</title>
+    <link href="https://example.com/blog/secondpost/"/>
+    <updated>2018-07-04T00:00:00.000Z</updated>
+    <id>https://example.com/blog/secondpost/</id>
+    <content type="html"><![CDATA[&lt;p&gt;Leverage agile frameworks to provide a robust synopsis for high level overviews. Iterative approaches to corporate strategy foster collaborative thinking to further the overall value proposition. Organically grow the holistic world view of disruptive innovation via workplace diversity and empowerment.&lt;/p&gt;
+&lt;h2&gt;Section Header&lt;/h2&gt;
+&lt;p&gt;&lt;a href=&quot;/blog/firstpost.md&quot;&gt;First post&lt;/a&gt;
+&lt;a href=&quot;blog/thirdpost.md&quot;&gt;Third post&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Bring to the table win-win survival strategies to ensure proactive domination. At the end of the day, going forward, a new normal that has evolved from generation X is on the runway heading towards a streamlined cloud solution. User generated content in real-time will have multiple touchpoints for offshoring.&lt;/p&gt;
+&lt;p&gt;Capitalize on low hanging fruit to identify a ballpark value added activity to beta test. Override the digital divide with additional clickthroughs from DevOps. Nanotechnology immersion along the information highway will close the loop on focusing solely on the bottom line.&lt;/p&gt;
+]]></content>
+    <summary>This is a post on My Blog about leveraging agile frameworks.</summary>
+    <category term="number 2"/>
+  </entry>
+  <entry>
+    <title>This is my third post.</title>
+    <link href="https://example.com/blog/thirdpost/"/>
+    <updated>2018-08-24T00:00:00.000Z</updated>
+    <id>https://example.com/blog/thirdpost/</id>
+    <content type="html"><![CDATA[&lt;p&gt;Leverage agile frameworks to provide a robust synopsis for high level overviews. Iterative approaches to corporate strategy foster collaborative thinking to further the overall value proposition. Organically grow the holistic world view of disruptive innovation via workplace diversity and empowerment.&lt;/p&gt;
+&lt;h2&gt;Code&lt;/h2&gt;
+&lt;h3&gt;This is a very long heading that I want to wrap This is a very long heading that I want to wrap This is a very long heading that I want to wrap This is a very long heading that I want to wrap&lt;/h3&gt;
+&lt;p&gt;Bring to the table win-win survival strategies to ensure proactive domination. At the end of the day, going forward, a new normal that has evolved from generation X is on the runway heading towards a streamlined cloud solution. User generated content in real-time will have multiple touchpoints for offshoring.&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-js&quot;&gt;// this is a command
+function myCommand() {
+	let counter = 0;
+	counter++;
+}
+
+// Test with a line break above this line.
+console.log(&#39;Test&#39;);
+&lt;/code&gt;&lt;/pre&gt;
+&lt;h3&gt;Heading with a &lt;a href=&quot;#code&quot;&gt;link&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Bring to the table win-win survival strategies to ensure proactive domination. At the end of the day, going forward, a new normal that has evolved from generation X is on the runway heading towards a streamlined cloud solution. User generated content in real-time will have multiple touchpoints for offshoring.&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;// this is a command
+function myCommand() {
+	let counter = 0;
+	counter++;
+}
+
+// Test with a line break above this line.
+console.log(&#39;Test&#39;);
+&lt;/code&gt;&lt;/pre&gt;
+&lt;h2&gt;Section Header&lt;/h2&gt;
+&lt;p&gt;Capitalize on low hanging fruit to identify a ballpark value added activity to beta test. Override the digital divide with additional clickthroughs from DevOps. Nanotechnology immersion along the information highway will close the loop on focusing solely on the bottom line.&lt;/p&gt;
+]]></content>
+    <summary>This is a post on My Blog about win-win survival strategies.</summary>
+    <category term="second tag"/>
+    <category term="posts with two tags"/>
+  </entry>
+  <entry>
+    <title>This is my fourth post</title>
+    <link href="https://example.com/blog/fourthpost/"/>
+    <updated>2018-09-30T00:00:00.000Z</updated>
+    <id>https://example.com/blog/fourthpost/</id>
+    <content type="html"><![CDATA[&lt;p&gt;Leverage agile frameworks to provide a robust synopsis for high level overviews. Iterative approaches to corporate strategy foster collaborative thinking to further the overall value proposition. Organically grow the holistic world view of disruptive innovation via workplace diversity and empowerment.&lt;/p&gt;
+&lt;p&gt;Bring to the table win-win survival strategies to ensure proactive domination. At the end of the day, going forward, a new normal that has evolved from generation X is on the runway heading towards a streamlined cloud solution. User generated content in real-time will have multiple touchpoints for offshoring.&lt;/p&gt;
+&lt;img src=&quot;./possum.png&quot; alt=&quot;A possum parent and two possum kids hanging from the iconic red balloon&quot;&gt;
+&lt;h2&gt;Section Header&lt;/h2&gt;
+&lt;p&gt;Capitalize on low hanging fruit to identify a ballpark value added activity to beta test. Override the digital divide with additional clickthroughs from DevOps. Nanotechnology immersion along the information highway will close the loop on focusing solely on the bottom line.&lt;/p&gt;
+]]></content>
+    <summary>This is a post on My Blog about touchpoints and circling wagons.</summary>
+    <category term="second tag"/>
+  </entry>
+  <entry>
+    <title>This is a fifth post (draft)</title>
+    <link href="https://example.com/blog/fifthpost/"/>
+    <updated>2023-01-23T00:00:00.000Z</updated>
+    <id>https://example.com/blog/fifthpost/</id>
+    <content type="html"><![CDATA[&lt;p&gt;This is a draft post&lt;/p&gt;
+]]></content>
+    <summary>This is a draft post
+</summary>
+  </entry>
+  <entry>
+    <title>A Raisin in the Sun</title>
+    <link href="https://example.com/blog/drama/raisin/"/>
+    <updated>2024-12-27T20:43:11.781Z</updated>
+    <id>https://example.com/blog/drama/raisin/</id>
+    <content type="html"><![CDATA[&lt;p&gt;(excerpt)&lt;/p&gt;
+&lt;p&gt;MAMA: Son—how come you talk so much &#39;bout money?&lt;/p&gt;
+&lt;p&gt;WALTER (&lt;em&gt;with immense passion&lt;/em&gt;): Because it is life, Mama!&lt;/p&gt;
+&lt;p&gt;MAMA: Oh—So now it’s life. Money is life. Once upon a time freedom used to be life—now it’s money. I guess the world really do change ...&lt;/p&gt;
+&lt;p&gt;WALTER: No—it was always money, Mama. We just didn’t know about it.&lt;/p&gt;
+&lt;p&gt;MAMA: No . . . something has changed. (&lt;em&gt;She looks at him&lt;/em&gt;) You something new, boy. In my time we was worried about not being lynched and getting to the North if we could and how to stay alive and still have a pinch of dignity too ... Now here come you and Beneatha—talking &#39;bout things we never even thought about hardly, me and your daddy. You ain’t satisfied or proud of nothing we done. I mean that you had a home; that we kept you out of trouble till you was grown; that you don’t have to ride to work on the back of nobody’s streetcar—You my children—but how different we done become.&lt;/p&gt;
+]]></content>
+    <summary>(excerpt)
+MAMA: Son—how come you talk so much &#39;bout money?
+WALTER (with immense passion): Because it is life, Mama!
+MAMA: Oh—So now it’s life. Money is life. Once upon a time freedom used to be life—now it’s money. I guess the world really do change ...
+WALTER: No—it was always money, Mama. We just didn’t know about it.
+MAMA: No . . . something has changed. (She looks at him) You something new, boy. In my time we was worried about not being lynched and getting to the North if we could and how to stay alive and still have a pinch of dignity too ... Now here come you and Beneatha—talking &#39;bout things we never even thought about hardly, me and your daddy. You ain’t satisfied or proud of nothing we done. I mean that you had a home; that we kept you out of trouble till you was grown; that you don’t have to ride to work on the back of nobody’s streetcar—You my children—but how different we done become.
+</summary>
+    <author>
+      <name>Lorraine Hansberry</name>
+    </author>
+  </entry>
+  <entry>
+    <title>O Captain! My Captain!</title>
+    <link href="https://example.com/blog/poem/o-captain/"/>
+    <updated>2024-12-27T20:43:11.782Z</updated>
+    <id>https://example.com/blog/poem/o-captain/</id>
+    <content type="html"><![CDATA[&lt;p&gt;O Captain! my Captain! our fearful trip is done;&lt;sup class=&quot;footnote-ref&quot;&gt;&lt;a href=&quot;#fn1&quot; id=&quot;fnref1&quot;&gt;[1]&lt;/a&gt;&lt;/sup&gt;
+The ship has weather’d every rack, the prize we sought is won,
+The port is near, the bells I hear, the people all exulting,
+While follow eyes the steady keel, the vessel grim and daring;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;But O heart! heart! heart!{.indent-3}&lt;/li&gt;
+&lt;li&gt;O the bleeding drops of red,{.indent-4}&lt;/li&gt;
+&lt;li&gt;Where on the deck my Captain lies,{.indent-5}&lt;/li&gt;
+&lt;li&gt;Fallen cold and dead.{.indent-6}&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;O Captain! my Captain! rise up and hear the bells;
+Rise up—for you the flag is flung—for you the bugle&lt;sup class=&quot;footnote-ref&quot;&gt;&lt;a href=&quot;#fn2&quot; id=&quot;fnref2&quot;&gt;[2]&lt;/a&gt;&lt;/sup&gt; trills,
+For you bouquets and ribbon’d wreaths—for you the shores a-crowding,
+For you they call, the swaying mass, their eager faces turning;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Here Captain! dear father!{.indent-3}&lt;/li&gt;
+&lt;li&gt;This arm beneath your head!{.indent-4}&lt;/li&gt;
+&lt;li&gt;It is some dream that on the deck,{.indent-5}&lt;/li&gt;
+&lt;li&gt;You’ve fallen cold and dead.{.indent-6}&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;My Captain does not answer, his lips are pale and still,&lt;sup class=&quot;footnote-ref&quot;&gt;&lt;a href=&quot;#fn3&quot; id=&quot;fnref3&quot;&gt;[3]&lt;/a&gt;&lt;/sup&gt;
+My father does not feel my arm, he has no pulse nor will,
+The ship is anchor’d safe and sound, its voyage closed and done,
+From fearful trip the victor ship comes in with object won;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Exult O shores, and ring O bells!{.indent-3}&lt;/li&gt;
+&lt;li&gt;But I with mournful tread,{.indent-4}&lt;/li&gt;
+&lt;li&gt;Walk the deck my Captain lies,{.indent-5}&lt;/li&gt;
+&lt;li&gt;Fallen cold and dead.{.indent-6}&lt;/li&gt;
+&lt;/ul&gt;
+&lt;br&gt;
+&lt;hr&gt;
+&lt;h2&gt;Footnotes&lt;/h2&gt;
+&lt;hr class=&quot;footnotes-sep&quot;&gt;
+&lt;section class=&quot;footnotes&quot;&gt;
+&lt;ol class=&quot;footnotes-list&quot;&gt;
+&lt;li id=&quot;fn1&quot; class=&quot;footnote-item&quot;&gt;&lt;p&gt;The author had just landed in La Guardia Airport after the flight captain died. All the passengers stood up to applaud the co-pilot. We have it in good authority that the event in question led Yoko Ono to write her &amp;quot;Letter to John&amp;quot;:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;ul&gt;
+&lt;li&gt;On a windy day let&#39;s go flying&lt;/li&gt;
+&lt;li&gt;There may be no trees to rest on&lt;/li&gt;
+&lt;li&gt;There may be no clouds to ride&lt;/li&gt;
+&lt;li&gt;But we&#39;ll have our wings and the wind will be with us&lt;/li&gt;
+&lt;li&gt;That&#39;s enough for me, that&#39;s enough for me.
+{:.poetry}&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;
+ &lt;a href=&quot;#fnref1&quot; class=&quot;footnote-backref&quot;&gt;↩︎&lt;/a&gt;&lt;/li&gt;
+&lt;li id=&quot;fn2&quot; class=&quot;footnote-item&quot;&gt;&lt;p&gt;The bugle is a small trumpet implicated in the military industrial complex. &lt;a href=&quot;#fnref2&quot; class=&quot;footnote-backref&quot;&gt;↩︎&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li id=&quot;fn3&quot; class=&quot;footnote-item&quot;&gt;&lt;p&gt;Another footnote. Why not? &lt;a href=&quot;#fnref3&quot; class=&quot;footnote-backref&quot;&gt;↩︎&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/section&gt;
+]]></content>
+    <summary>O Captain! my Captain! our fearful trip is done;[1]
+The ship has weather’d every rack, the prize we sought is won,
+The port is near, the bells I hear, the people all exulting,
+While follow eyes the steady keel, the vessel grim and daring;
+
+But O heart! heart! heart!{.indent-3}
+O the bleeding drops of red,{.indent-4}
+Where on the deck my Captain lies,{.indent-5}
+Fallen cold and dead.{.indent-6}
+
+O Captain! my Captain! rise up and hear the bells;
+Rise up—for you the flag is flung—for you the bugle[2] trills,
+For you bouquets and ribbon’d wreaths—for you the shores a-crowding,
+For you they call, the swaying mass, their eager faces turning;
+
+Here Captain! dear father!{.indent-3}
+This arm beneath your head!{.indent-4}
+It is some dream that on the deck,{.indent-5}
+You’ve fallen cold and dead.{.indent-6}
+
+My Captain does not answer, his lips are pale and still,[3]
+My father does not feel my arm, he has no pulse nor will,
+The ship is anchor’d safe and sound, its voyage closed and done,
+From fearful trip the victor ship comes in with object won;
+
+Exult O shores, and ring O bells!{.indent-3}
+But I with mournful tread,{.indent-4}
+Walk the deck my Captain lies,{.indent-5}
+Fallen cold and dead.{.indent-6}
+
+
+
+Footnotes
+
+
+
+The author had just landed in La Guardia Airport after the flight captain died. All the passengers stood up to applaud the co-pilot. We have it in good authority that the event in question led Yoko Ono to write her &amp;quot;Letter to John&amp;quot;:
+
+
+On a windy day let&#39;s go flying
+There may be no trees to rest on
+There may be no clouds to ride
+But we&#39;ll have our wings and the wind will be with us
+That&#39;s enough for me, that&#39;s enough for me.
+{:.poetry}
+
+
+ ↩︎
+The bugle is a small trumpet implicated in the military industrial complex. ↩︎
+
+Another footnote. Why not? ↩︎
+
+
+
+</summary>
+    <author>
+      <name>Walt Whitman</name>
+    </author>
+    <category term="captain"/>
+    <category term="ole"/>
+  </entry>
+  <entry>
+    <title>Dreams</title>
+    <link href="https://example.com/blog/poem/dreams/"/>
+    <updated>2024-12-27T20:43:11.782Z</updated>
+    <id>https://example.com/blog/poem/dreams/</id>
+    <content type="html"><![CDATA[&lt;ul&gt;
+&lt;li&gt;Hold fast to dreams&lt;/li&gt;
+&lt;li&gt;For if dreams die&lt;/li&gt;
+&lt;li&gt;Life is a broken-winged bird&lt;/li&gt;
+&lt;li&gt;That cannot fly.&lt;/li&gt;
+&lt;li&gt;Hold fast to dreams&lt;/li&gt;
+&lt;li&gt;For when dreams go&lt;/li&gt;
+&lt;li&gt;Life is a barren field&lt;/li&gt;
+&lt;li&gt;Frozen with snow.&lt;/li&gt;
+&lt;/ul&gt;
+]]></content>
+    <summary>
+Hold fast to dreams
+For if dreams die
+Life is a broken-winged bird
+That cannot fly.
+Hold fast to dreams
+For when dreams go
+Life is a barren field
+Frozen with snow.
+
+</summary>
+    <author>
+      <name>Langston Hughes</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Delayed till she had ceased to know</title>
+    <link href="https://example.com/blog/poem/delayed/"/>
+    <updated>2024-12-27T20:43:11.782Z</updated>
+    <id>https://example.com/blog/poem/delayed/</id>
+    <content type="html"><![CDATA[&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;DELAYED till she had ceased to know,&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Delayed till in its vest of snow&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Her loving bosom lay.{.indent-2}&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;An hour behind the fleeting breath,&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Later by just an hour than death,—&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Oh, lagging yesterday!{.indent-2}&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Could she have guessed that it would be;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Could but a crier of the glee&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Have climbed the distant hill;{.indent-2}&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Had not the bliss so slow a pace,—&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Who knows but this surrendered face&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Were undefeated still?{:.indent-2}&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Oh, if there may departing be&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Any forgot by victory&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;In her imperial round,{.indent-2}&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Show them this meek apparelled thing,&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;That could not stop to be a king,&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Doubtful if it be crowned!{.indent-2}&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+]]></content>
+    <summary>
+
+DELAYED till she had ceased to know,
+
+
+Delayed till in its vest of snow
+
+
+Her loving bosom lay.{.indent-2}
+
+
+An hour behind the fleeting breath,
+
+
+Later by just an hour than death,—
+
+
+Oh, lagging yesterday!{.indent-2}
+
+
+Could she have guessed that it would be;
+
+
+Could but a crier of the glee
+
+
+Have climbed the distant hill;{.indent-2}
+
+
+Had not the bliss so slow a pace,—
+
+
+Who knows but this surrendered face
+
+
+Were undefeated still?{:.indent-2}
+
+
+Oh, if there may departing be
+
+
+Any forgot by victory
+
+
+In her imperial round,{.indent-2}
+
+
+Show them this meek apparelled thing,
+
+
+That could not stop to be a king,
+
+
+Doubtful if it be crowned!{.indent-2}
+
+
+</summary>
+    <author>
+      <name>Emily Dickinson</name>
+    </author>
+  </entry>
+  <entry>
+    <title>A Julia de Burgos</title>
+    <link href="https://example.com/blog/poem/a-julia/"/>
+    <updated>2024-12-28T03:24:38.669Z</updated>
+    <id>https://example.com/blog/poem/a-julia/</id>
+    <content type="html"><![CDATA[&lt;p&gt;Ya las gentes murmuran que yo soy tu enemiga
+porque dicen que en verso doy al mundo mi yo.&lt;/p&gt;
+&lt;p&gt;Mienten, &lt;em&gt;Julia de Burgos&lt;/em&gt;. Mienten, Julia de Burgos.
+La que se alza en mis versos no es tu voz: es mi voz
+porque tú eres &lt;a href=&quot;http://www.spanishdict.com/translate/ropaje&quot;&gt;ropaje&lt;/a&gt; y la esencia soy yo; y el más
+profundo abismo se tiende entre las dos.&lt;/p&gt;
+&lt;p&gt;Tú eres fria muñeca de mentira social,
+y yo, viril destello de la humana verdad.&lt;/p&gt;
+&lt;p&gt;Tú, miel de cortesana hipocresías; yo no;
+que en todos mis poemas desnudo el corazón.&lt;/p&gt;
+&lt;p&gt;Tú eres como tu mundo, egoísta;
+yo no; que en todo me lo juego a ser lo que soy yo.&lt;/p&gt;
+&lt;p&gt;Tú eres sólo la grave señora señorona; yo no,
+yo soy la vida, la fuerza, la mujer.&lt;/p&gt;
+&lt;p&gt;Tú eres de tu marido, de tu amo; yo no;
+yo de nadie, o de todos, porque a todos, a
+todos en mi limpio sentir y en mi pensar me doy.&lt;/p&gt;
+&lt;p&gt;Tú te rizas el pelo y te pintas; yo no;
+a mí me riza el viento, a mí me pinta el sol.&lt;/p&gt;
+&lt;p&gt;Tú eres dama casera, resignada, sumisa,
+atada a los prejuicios de los hombres; yo no;
+que yo soy Rocinante corriendo desbocado
+olfateando horizontes de justicia de Dios.&lt;/p&gt;
+&lt;p&gt;Tú en ti misma no mandas;
+a ti todos te mandan; en ti mandan tu esposo, tus
+padres, tus parientes, el cura, el modista,
+el teatro, el casino, el auto,
+las alhajas, el banquete, el champán, el cielo
+y el infierno, y el que dirán social.&lt;/p&gt;
+&lt;p&gt;En mí no, que en mí manda mi solo corazón,
+mi solo pensamiento; quien manda en mí soy yo.&lt;/p&gt;
+&lt;p&gt;Tú, flor de aristocracia; y yo, la flor del pueblo.
+Tú en ti lo tienes todo y a todos se
+lo debes, mientras que yo, mi nada a nadie se la debo.&lt;/p&gt;
+&lt;p&gt;Tú, clavada al estático dividendo ancestral,
+y yo, un uno en la cifra del divisor
+social somos el duelo a muerte que se acerca fatal.&lt;/p&gt;
+&lt;p&gt;Cuando las multitudes corran alborotadas
+dejando atrás cenizas de injusticias quemadas,
+y cuando con la tea de las siete virtudes,
+tras los siete pecados, corran las multitudes,
+contra ti, y contra todo lo injusto y lo inhumano,
+yo iré en medio de ellas con la tea en la mano.&lt;/p&gt;
+]]></content>
+    <summary>Ya las gentes murmuran que yo soy tu enemiga
+porque dicen que en verso doy al mundo mi yo.
+Mienten, Julia de Burgos. Mienten, Julia de Burgos.
+La que se alza en mis versos no es tu voz: es mi voz
+porque tú eres ropaje y la esencia soy yo; y el más
+profundo abismo se tiende entre las dos.
+Tú eres fria muñeca de mentira social,
+y yo, viril destello de la humana verdad.
+Tú, miel de cortesana hipocresías; yo no;
+que en todos mis poemas desnudo el corazón.
+Tú eres como tu mundo, egoísta;
+yo no; que en todo me lo juego a ser lo que soy yo.
+Tú eres sólo la grave señora señorona; yo no,
+yo soy la vida, la fuerza, la mujer.
+Tú eres de tu marido, de tu amo; yo no;
+yo de nadie, o de todos, porque a todos, a
+todos en mi limpio sentir y en mi pensar me doy.
+Tú te rizas el pelo y te pintas; yo no;
+a mí me riza el viento, a mí me pinta el sol.
+Tú eres dama casera, resignada, sumisa,
+atada a los prejuicios de los hombres; yo no;
+que yo soy Rocinante corriendo desbocado
+olfateando horizontes de justicia de Dios.
+Tú en ti misma no mandas;
+a ti todos te mandan; en ti mandan tu esposo, tus
+padres, tus parientes, el cura, el modista,
+el teatro, el casino, el auto,
+las alhajas, el banquete, el champán, el cielo
+y el infierno, y el que dirán social.
+En mí no, que en mí manda mi solo corazón,
+mi solo pensamiento; quien manda en mí soy yo.
+Tú, flor de aristocracia; y yo, la flor del pueblo.
+Tú en ti lo tienes todo y a todos se
+lo debes, mientras que yo, mi nada a nadie se la debo.
+Tú, clavada al estático dividendo ancestral,
+y yo, un uno en la cifra del divisor
+social somos el duelo a muerte que se acerca fatal.
+Cuando las multitudes corran alborotadas
+dejando atrás cenizas de injusticias quemadas,
+y cuando con la tea de las siete virtudes,
+tras los siete pecados, corran las multitudes,
+contra ti, y contra todo lo injusto y lo inhumano,
+yo iré en medio de ellas con la tea en la mano.
+</summary>
+    <author>
+      <name>Julia de Burgos</name>
+    </author>
+  </entry>
+</feed>

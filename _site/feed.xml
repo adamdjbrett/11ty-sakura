@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>11ty Sakura</title>
+    <link>https://example.com</link>
+    <description>A minimal Eleventy blog using sakura.css and a duotone palette</description>
+    <language>en</language>
+    <atom:link href="https://example.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>This is my first post.</title>
+      <link>https://example.com/blog/firstpost/</link>
+      <description><![CDATA[This is a post on My Blog about agile frameworks.]]></description>
+      <pubDate>Tue, 01 May 2018 00:00:00 GMT</pubDate>
+      <guid>https://example.com/blog/firstpost/</guid>
+      <category>another tag</category>
+    </item>
+    <item>
+      <title>This is my second post with a much longer title.</title>
+      <link>https://example.com/blog/secondpost/</link>
+      <description><![CDATA[This is a post on My Blog about leveraging agile frameworks.]]></description>
+      <pubDate>Wed, 04 Jul 2018 00:00:00 GMT</pubDate>
+      <guid>https://example.com/blog/secondpost/</guid>
+      <category>number 2</category>
+    </item>
+    <item>
+      <title>This is my third post.</title>
+      <link>https://example.com/blog/thirdpost/</link>
+      <description><![CDATA[This is a post on My Blog about win-win survival strategies.]]></description>
+      <pubDate>Fri, 24 Aug 2018 00:00:00 GMT</pubDate>
+      <guid>https://example.com/blog/thirdpost/</guid>
+      <category>second tag</category>
+      <category>posts with two tags</category>
+    </item>
+    <item>
+      <title>This is my fourth post</title>
+      <link>https://example.com/blog/fourthpost/</link>
+      <description><![CDATA[This is a post on My Blog about touchpoints and circling wagons.]]></description>
+      <pubDate>Sun, 30 Sep 2018 00:00:00 GMT</pubDate>
+      <guid>https://example.com/blog/fourthpost/</guid>
+      <category>second tag</category>
+    </item>
+    <item>
+      <title>This is a fifth post (draft)</title>
+      <link>https://example.com/blog/fifthpost/</link>
+      <description><![CDATA[This is a draft post
+]]></description>
+      <pubDate>Mon, 23 Jan 2023 00:00:00 GMT</pubDate>
+      <guid>https://example.com/blog/fifthpost/</guid>
+    </item>
+    <item>
+      <title>A Raisin in the Sun</title>
+      <link>https://example.com/blog/drama/raisin/</link>
+      <description><![CDATA[(excerpt)
+MAMA: Son—how come you talk so much &#39;bout money?
+WALTER (with immense passion): Because it is life, Mama!
+MAMA: Oh—So now it’s life. Money is life. Once upon a time freedom used to be life—now it’s money. I guess the world really do change ...
+WALTER: No—it was always money, Mama. We just didn’t know about it.
+MAMA: No . . . something has changed. (She looks at him) You something new, boy. In my time we was worried about not being lynched and getting to the North if we could and how to stay alive and still have a pinch of dignity too ... Now here come you and Beneatha—talking &#39;bout things we never even thought about hardly, me and your daddy. You ain’t satisfied or proud of nothing we done. I mean that you had a home; that we kept you out of trouble till you was grown; that you don’t have to ride to work on the back of nobody’s streetcar—You my children—but how different we done become.
+]]></description>
+      <pubDate>Fri, 27 Dec 2024 20:43:11 GMT</pubDate>
+      <guid>https://example.com/blog/drama/raisin/</guid>
+      <author>Lorraine Hansberry</author>
+    </item>
+    <item>
+      <title>O Captain! My Captain!</title>
+      <link>https://example.com/blog/poem/o-captain/</link>
+      <description><![CDATA[O Captain! my Captain! our fearful trip is done;[1]
+The ship has weather’d every rack, the prize we sought is won,
+The port is near, the bells I hear, the people all exulting,
+While follow eyes the steady keel, the vessel grim and daring;
+
+But O heart! heart! heart!{.indent-3}
+O the bleeding drops of red,{.indent-4}
+Where on the deck my Captain lies,{.indent-5}
+Fallen cold and dead.{.indent-6}
+
+O Captain! my Captain! rise up and hear the bells;
+Rise up—for you the flag is flung—for you the bugle[2] trills,
+For you bouquets and ribbon’d wreaths—for you the shores a-crowding,
+For you they call, the swaying mass, their eager faces turning;
+
+Here Captain! dear father!{.indent-3}
+This arm beneath your head!{.indent-4}
+It is some dream that on the deck,{.indent-5}
+You’ve fallen cold and dead.{.indent-6}
+
+My Captain does not answer, his lips are pale and still,[3]
+My father does not feel my arm, he has no pulse nor will,
+The ship is anchor’d safe and sound, its voyage closed and done,
+From fearful trip the victor ship comes in with object won;
+
+Exult O shores, and ring O bells!{.indent-3}
+But I with mournful tread,{.indent-4}
+Walk the deck my Captain lies,{.indent-5}
+Fallen cold and dead.{.indent-6}
+
+
+
+Footnotes
+
+
+
+The author had just landed in La Guardia Airport after the flight captain died. All the passengers stood up to applaud the co-pilot. We have it in good authority that the event in question led Yoko Ono to write her &amp;quot;Letter to John&amp;quot;:
+
+
+On a windy day let&#39;s go flying
+There may be no trees to rest on
+There may be no clouds to ride
+But we&#39;ll have our wings and the wind will be with us
+That&#39;s enough for me, that&#39;s enough for me.
+{:.poetry}
+
+
+ ↩︎
+The bugle is a small trumpet implicated in the military industrial complex. ↩︎
+
+Another footnote. Why not? ↩︎
+
+
+
+]]></description>
+      <pubDate>Fri, 27 Dec 2024 20:43:11 GMT</pubDate>
+      <guid>https://example.com/blog/poem/o-captain/</guid>
+      <author>Walt Whitman</author>
+      <category>captain</category>
+      <category>ole</category>
+    </item>
+    <item>
+      <title>Dreams</title>
+      <link>https://example.com/blog/poem/dreams/</link>
+      <description><![CDATA[
+Hold fast to dreams
+For if dreams die
+Life is a broken-winged bird
+That cannot fly.
+Hold fast to dreams
+For when dreams go
+Life is a barren field
+Frozen with snow.
+
+]]></description>
+      <pubDate>Fri, 27 Dec 2024 20:43:11 GMT</pubDate>
+      <guid>https://example.com/blog/poem/dreams/</guid>
+      <author>Langston Hughes</author>
+    </item>
+    <item>
+      <title>Delayed till she had ceased to know</title>
+      <link>https://example.com/blog/poem/delayed/</link>
+      <description><![CDATA[
+
+DELAYED till she had ceased to know,
+
+
+Delayed till in its vest of snow
+
+
+Her loving bosom lay.{.indent-2}
+
+
+An hour behind the fleeting breath,
+
+
+Later by just an hour than death,—
+
+
+Oh, lagging yesterday!{.indent-2}
+
+
+Could she have guessed that it would be;
+
+
+Could but a crier of the glee
+
+
+Have climbed the distant hill;{.indent-2}
+
+
+Had not the bliss so slow a pace,—
+
+
+Who knows but this surrendered face
+
+
+Were undefeated still?{:.indent-2}
+
+
+Oh, if there may departing be
+
+
+Any forgot by victory
+
+
+In her imperial round,{.indent-2}
+
+
+Show them this meek apparelled thing,
+
+
+That could not stop to be a king,
+
+
+Doubtful if it be crowned!{.indent-2}
+
+
+]]></description>
+      <pubDate>Fri, 27 Dec 2024 20:43:11 GMT</pubDate>
+      <guid>https://example.com/blog/poem/delayed/</guid>
+      <author>Emily Dickinson</author>
+    </item>
+    <item>
+      <title>A Julia de Burgos</title>
+      <link>https://example.com/blog/poem/a-julia/</link>
+      <description><![CDATA[Ya las gentes murmuran que yo soy tu enemiga
+porque dicen que en verso doy al mundo mi yo.
+Mienten, Julia de Burgos. Mienten, Julia de Burgos.
+La que se alza en mis versos no es tu voz: es mi voz
+porque tú eres ropaje y la esencia soy yo; y el más
+profundo abismo se tiende entre las dos.
+Tú eres fria muñeca de mentira social,
+y yo, viril destello de la humana verdad.
+Tú, miel de cortesana hipocresías; yo no;
+que en todos mis poemas desnudo el corazón.
+Tú eres como tu mundo, egoísta;
+yo no; que en todo me lo juego a ser lo que soy yo.
+Tú eres sólo la grave señora señorona; yo no,
+yo soy la vida, la fuerza, la mujer.
+Tú eres de tu marido, de tu amo; yo no;
+yo de nadie, o de todos, porque a todos, a
+todos en mi limpio sentir y en mi pensar me doy.
+Tú te rizas el pelo y te pintas; yo no;
+a mí me riza el viento, a mí me pinta el sol.
+Tú eres dama casera, resignada, sumisa,
+atada a los prejuicios de los hombres; yo no;
+que yo soy Rocinante corriendo desbocado
+olfateando horizontes de justicia de Dios.
+Tú en ti misma no mandas;
+a ti todos te mandan; en ti mandan tu esposo, tus
+padres, tus parientes, el cura, el modista,
+el teatro, el casino, el auto,
+las alhajas, el banquete, el champán, el cielo
+y el infierno, y el que dirán social.
+En mí no, que en mí manda mi solo corazón,
+mi solo pensamiento; quien manda en mí soy yo.
+Tú, flor de aristocracia; y yo, la flor del pueblo.
+Tú en ti lo tienes todo y a todos se
+lo debes, mientras que yo, mi nada a nadie se la debo.
+Tú, clavada al estático dividendo ancestral,
+y yo, un uno en la cifra del divisor
+social somos el duelo a muerte que se acerca fatal.
+Cuando las multitudes corran alborotadas
+dejando atrás cenizas de injusticias quemadas,
+y cuando con la tea de las siete virtudes,
+tras los siete pecados, corran las multitudes,
+contra ti, y contra todo lo injusto y lo inhumano,
+yo iré en medio de ellas con la tea en la mano.
+]]></description>
+      <pubDate>Sat, 28 Dec 2024 03:24:38 GMT</pubDate>
+      <guid>https://example.com/blog/poem/a-julia/</guid>
+      <author>Julia de Burgos</author>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,30 @@
+---
+layout: base
+---
+<article>
+  <h1>{{ title }}</h1>
+  {% if date %}
+  <p><small>Published on {{ date | date("LLL d, yyyy") }}</small></p>
+  {% endif %}
+  
+  {{ content | safe }}
+</article>
+
+<nav class="pagination-nav">
+{%- set previousPost = collections.posts | getPreviousCollectionItem %}
+{%- set nextPost = collections.posts | getNextCollectionItem %}
+{%- if previousPost or nextPost %}
+  <div class="pagination-links">
+    {%- if previousPost %}
+    <a href="{{ previousPost.url }}" class="prev-post">
+      ← Previous: {{ previousPost.data.title }}
+    </a>
+    {%- endif %}
+    {%- if nextPost %}
+    <a href="{{ nextPost.url }}" class="next-post">
+      Next: {{ nextPost.data.title }} →
+    </a>
+    {%- endif %}
+  </div>
+{%- endif %}
+</nav>
