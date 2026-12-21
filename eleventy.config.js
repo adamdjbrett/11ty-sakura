@@ -178,7 +178,7 @@ export default function(eleventyConfig) {
   });
 
   return {
-    dir: { input: "src", includes: "_includes", layouts: "_layouts" },
+    dir: { input: "src", layouts: "_layouts", output: "_site" },
     markdownTemplateEngine: "njk",
     htmlTemplateEngine: "njk",
   };
